@@ -184,3 +184,83 @@
         grid-template-columns: 1fr;
     }
 }
+.login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh;
+    padding: 40px 20px;
+}
+
+.formulario {
+    width: 100%;
+    max-width: 420px;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.formulario h1 {
+    text-align: center;
+    margin-top: 0;
+}
+
+.formulario > p {
+    text-align: center;
+    line-height: 1.5;
+}
+
+.formulario label {
+    display: block;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.formulario input:focus,
+.formulario select:focus,
+.formulario textarea:focus {
+    outline: 2px solid #2563eb;
+}
+
+.formulario .boton {
+    width: 100%;
+    margin-top: 25px;
+    font-size: 16px;
+}
+
+.boton:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+.campo-password {
+    position: relative;
+}
+
+.campo-password input {
+    padding-right: 45px;
+}
+
+.ver-password {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: #64748b;
+    padding: 0;
+    display: flex;
+    align-items: center;
+}
