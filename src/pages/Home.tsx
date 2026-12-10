@@ -1,5 +1,6 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
+import ListaCursos from "../components/ListaCursos";
 
 function Home() {
     return (
@@ -27,6 +28,8 @@ function Home() {
                         Explora nuestra oferta de cursos y encuentra
                         el que mejor se adapte a tus intereses.
                     </p>
+
+                    <ListaCursos />
                 </section>
 
                 <section className="nosotros">

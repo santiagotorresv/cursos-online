@@ -130,3 +130,57 @@
         font-size: 30px;
     }
 }
+.lista-cursos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.tarjeta-curso {
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+}
+
+.tarjeta-curso img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+.contenido-curso {
+    padding: 20px;
+}
+
+.categoria {
+    display: inline-block;
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 10px;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+.contenido-curso h3 {
+    color: #1e293b;
+    margin-bottom: 10px;
+}
+
+.contenido-curso p {
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.error {
+    color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+    .lista-cursos {
+        grid-template-columns: 1fr;
+    }
+}
