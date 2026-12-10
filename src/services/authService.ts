@@ -40,3 +40,22 @@ export function obtenerUsuario(): Usuario | null {
 
     return usuario ? JSON.parse(usuario) : null;
 }
+export function eliminarSesion() {
+    localStorage.removeItem("token");
+    localStorage.removeItem("usuario");
+}
+export async function cerrarSesion() {
+    const token = obtenerToken();
+
+    try {
+        if (token) {
+            await api.post("/auth/v1/logout", null, {
+                headers: {
+                    Authorization: `Bearer ${token}`
+                }
+            });
+        }
+    } finally {
+        eliminarSesion();
+    }
+}

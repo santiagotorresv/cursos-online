@@ -264,3 +264,31 @@
     display: flex;
     align-items: center;
 }
+.panel {
+    padding: 40px 7%;
+    min-height: 70vh;
+}
+
+.panel h1 {
+    margin-top: 0;
+    color: #1e293b;
+}
+
+.panel > p {
+    color: #475569;
+    line-height: 1.6;
+}
+
+.mensaje-carga {
+    text-align: center;
+    padding: 40px;
+}
+
+.rol-usuario {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    padding: 6px 12px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+}
