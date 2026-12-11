@@ -292,3 +292,140 @@
     font-size: 14px;
     font-weight: bold;
 }
+.menu-admin {
+    display: flex;
+    gap: 10px;
+    margin: 30px 0;
+    border-bottom: 1px solid #cbd5e1;
+    flex-wrap: wrap;
+}
+
+.menu-admin button {
+    background-color: transparent;
+    color: #475569;
+    border: none;
+    padding: 14px 25px;
+    font-size: 16px;
+    border-radius: 6px 6px 0 0;
+}
+
+.menu-admin button.activo {
+    background-color: #2563eb;
+    color: white;
+}
+
+.menu-admin button:hover:not(.activo) {
+    background-color: #e2e8f0;
+}
+.encabezado-gestion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.formulario-crud {
+    max-width: 600px;
+    margin-bottom: 30px;
+}
+
+.formulario-crud h2 {
+    margin-top: 0;
+}
+
+.formulario-crud textarea {
+    resize: vertical;
+}
+
+.acciones-formulario {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.acciones-formulario .boton {
+    width: auto;
+    margin-top: 0;
+}
+
+.boton-secundario {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 6px;
+}
+
+.tabla-contenedor {
+    overflow-x: auto;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.tabla-contenedor table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabla-contenedor th,
+.tabla-contenedor td {
+    padding: 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.tabla-contenedor th {
+    background-color: #1e293b;
+    color: white;
+}
+
+.tabla-contenedor tr:hover td {
+    background-color: #f8fafc;
+}
+
+.acciones {
+    display: flex;
+    gap: 8px;
+}
+
+.boton-editar {
+    background-color: #dbeafe;
+    color: #1d4ed8;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.boton-eliminar {
+    background-color: #fee2e2;
+    color: #b91c1c;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+}
+
+.exito {
+    background-color: #dcfce7;
+    color: #166534;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+@media (max-width: 600px) {
+    .menu-admin button {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+
+    .acciones-formulario {
+        flex-wrap: wrap;
+    }
+
+    .tabla-contenedor th,
+    .tabla-contenedor td {
+        padding: 10px;
+    }
+}
