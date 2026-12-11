@@ -38,7 +38,16 @@ export function obtenerToken() {
 export function obtenerUsuario(): Usuario | null {
     const usuario = localStorage.getItem("usuario");
 
-    return usuario ? JSON.parse(usuario) : null;
+    if (!usuario) {
+        return null;
+    }
+
+    try {
+        return JSON.parse(usuario);
+    } catch {
+        eliminarSesion();
+        return null;
+    }
 }
 export function eliminarSesion() {
     localStorage.removeItem("token");

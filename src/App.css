@@ -493,3 +493,57 @@
     color: #475569;
     margin-bottom: 30px;
 }
+.tarjeta-curso,
+.contenido-curso,
+.curso-invitado {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+    max-width: 100%;
+}
+
+@media (max-width: 600px) {
+    .panel,
+    .seccion,
+    .nosotros {
+        padding: 30px 5%;
+    }
+
+    .panel h1 {
+        font-size: 26px;
+    }
+
+    .formulario {
+        padding: 20px;
+    }
+
+    .encabezado-gestion {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .menu-admin {
+        gap: 5px;
+    }
+
+    .menu-admin button {
+        flex: 1;
+        padding: 12px 8px;
+    }
+
+    .detalle-modulos {
+        padding: 15px;
+    }
+
+    .acciones {
+        flex-wrap: wrap;
+    }
+
+    .pagina-404 h1 {
+        font-size: 75px;
+    }
+}
