@@ -2,6 +2,8 @@ import { useState } from "react";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import GestionCursos from "../components/GestionCursos";
+import GestionModulos from "../components/GestionModulos";
+import GestionEstudiantes from "../components/GestionEstudiantes";
 
 function Admin() {
     const [seccion, setSeccion] = useState("cursos");
@@ -42,9 +44,9 @@ function Admin() {
 
                 {seccion === "cursos" && <GestionCursos />}
 
-                {seccion === "modulos" && <h2>Gestión de módulos</h2>}
+                {seccion === "modulos" && <GestionModulos />}
 
-                {seccion === "estudiantes" && <h2>Gestión de estudiantes</h2>}
+                {seccion === "estudiantes" && <GestionEstudiantes />}
             </main>
 
             <Footer />
