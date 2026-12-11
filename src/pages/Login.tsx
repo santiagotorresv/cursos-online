@@ -5,6 +5,7 @@ import axios from "axios";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import { iniciarSesion, guardarSesion } from "../services/authService";
+import SEO from "../components/SEO";
 
 function Login() {
     const [email, setEmail] = useState("");
@@ -62,6 +63,10 @@ function Login() {
 
     return (
         <>
+            <SEO
+                titulo="Iniciar sesión"
+                descripcion="Accede a tu cuenta de EduOnline y consulta los cursos disponibles."
+            />  
             <Navbar />
 
             <main className="login">

@@ -4,12 +4,17 @@ import Footer from "../components/Footer";
 import GestionCursos from "../components/GestionCursos";
 import GestionModulos from "../components/GestionModulos";
 import GestionEstudiantes from "../components/GestionEstudiantes";
+import SEO from "../components/SEO";
 
 function Admin() {
     const [seccion, setSeccion] = useState("cursos");
 
     return (
-        <>
+        <>  
+            <SEO
+                titulo="Panel de administración"
+                descripcion="Gestiona los cursos, módulos y estudiantes de EduOnline."
+            />  
             <Navbar />
 
             <main className="panel">

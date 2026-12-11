@@ -1,10 +1,16 @@
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import ListaCursos from "../components/ListaCursos";
+import SEO from "../components/SEO";
 
 function Home() {
     return (
         <>
+            <SEO
+                titulo="Plataforma de cursos online"
+                descripcion="Aprende programación, desarrollo web, bases de datos y diseño UX/UI con los cursos online de EduOnline."
+            />
+            
             <Navbar />
 
             <main>

@@ -6,6 +6,7 @@ import type { Curso } from "../interfaces/Curso";
 import type { Modulo } from "../interfaces/Modulo";
 import { obtenerCursos } from "../services/cursoService";
 import { obtenerModulos } from "../services/moduloService";
+import SEO from "../components/SEO";
 
 function Invitado() {
     const [cursos, setCursos] = useState<Curso[]>([]);
@@ -34,6 +35,10 @@ function Invitado() {
 
     return (
         <>
+            <SEO
+                titulo="Panel del invitado"
+                descripcion="Explora los cursos online de EduOnline y consulta sus módulos y contenidos."
+            />
             <Navbar />
 
             <main className="panel">
