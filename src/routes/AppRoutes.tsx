@@ -5,6 +5,8 @@ import Admin from "../pages/Admin";
 import Invitado from "../pages/Invitado";
 import NotFound from "../pages/NotFound";
 import RutaProtegida from "./RutaProtegida";
+import FAQ from "../pages/FAQ";
+import Estadisticas from "../pages/Estadisticas";
 
 function AppRoutes() {
     return (
@@ -12,6 +14,8 @@ function AppRoutes() {
             <Route path="/" element={<Home />} />
 
             <Route path="/login" element={<Login />} />
+            
+            <Route path="/faq" element={<FAQ />} />
 
             <Route path="/admin" element={
                 <RutaProtegida key="admin" rol="admin">
@@ -22,6 +26,12 @@ function AppRoutes() {
             <Route path="/invitado" element={
                 <RutaProtegida key="invitado" rol="invitado">
                     <Invitado />
+                </RutaProtegida>
+            } />
+            
+            <Route path="/estadisticas" element={
+                <RutaProtegida key="estadisticas">
+                    <Estadisticas />
                 </RutaProtegida>
             } />
 

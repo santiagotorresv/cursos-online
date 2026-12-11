@@ -33,8 +33,12 @@ function Navbar() {
 
                 <a href="/#cursos">Cursos</a>
 
+                <Link to="/faq">FAQ</Link>
+
                 {token && usuario ? (
                     <>
+                        <Link to="/estadisticas">Estadísticas</Link>
+                        
                         <Link to={
                             usuario.app_metadata.rol === "admin"
                                 ? "/admin"

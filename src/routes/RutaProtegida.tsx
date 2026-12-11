@@ -9,7 +9,7 @@ import {
 
 interface Props {
     children: ReactNode;
-    rol: "admin" | "invitado";
+    rol?: "admin" | "invitado";
 }
 
 function RutaProtegida({ children, rol }: Props) {
@@ -29,7 +29,7 @@ function RutaProtegida({ children, rol }: Props) {
         verificarUsuario(token)
             .then(usuario => {
                 if (activo) {
-                    setPermitido(usuario.app_metadata.rol === rol);
+                    setPermitido(!rol || usuario.app_metadata.rol === rol);
                 }
             })
             .catch(() => {
